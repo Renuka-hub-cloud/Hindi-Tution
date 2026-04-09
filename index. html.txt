@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renuka Shaw | Expert Hindi Tuition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Renuka Shaw</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Master Hindi with 20 Years of Experience</h1>
+            <p>Expert Coaching for Classes 5-12 | ICSE, ISC & CBSE Boards</p>
+            <a href="https://wa.me/917355482779" class="btn">Enroll Now</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="profile-circle">
+                <img src="https://via.placeholder.com/250" alt="Renuka Shaw">
+            </div>
+            <h2>Meet Your Teacher</h2>
+            <p>With two decades of academic excellence, I specialize in transforming Hindi from a challenging subject into a high-scoring skill. Located at Ramkrishna Complex, Harinavi, I offer personalized attention through both online and offline modes.</p>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <h2>Our Programs</h2>
+        <div class="course-grid">
+            <div class="card">
+                <h3>Classes 5-8</h3>
+                <p>Foundation building, grammar, and vocabulary.</p>
+            </div>
+            <div class="card">
+                <h3>Classes 9-10</h3>
+                <p>Board Exam preparation and Literature analysis.</p>
+            </div>
+            <div class="card">
+                <h3>Classes 11-12</h3>
+                <p>Advanced ISC/CBSE curriculum and writing skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Details</h2>
+        <p><strong>Phone:</strong> +91 73554 82779</p>
+        <p><strong>Address:</strong> Ramkrishna Complex, Harinavi, NSC Bose Road</p>
+        <p><strong>Modes:</strong> Offline & Online Classes Available</p>
+        <a href="tel:7355482779" class="btn">Call Today</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Renuka Shaw Hindi Tuition. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
